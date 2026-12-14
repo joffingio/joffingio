@@ -10,7 +10,7 @@
   - [Brain MRI Restoration Using Deep Learning and Generative AI](https://github.com/joffincadn/BRAIN-MRI-RESTORATION-USING-CLASSICAL-AND-DEEP-LEARNING-APPROACHES)
 - <b>R, PCA, Robust PCA (RPCA), Regression Analysis, K-means Clustering</b>
   - [Robust PCA Analysis on Air Quality Index](https://github.com/joffincadn/RPCA-Analysis-Air-Quality-Index)
--<b>Python, SQL, pandas, scikit-learn, Logistic Regression, SMOTE, PCA</b>
+- <b>Python, SQL, pandas, scikit-learn, Logistic Regression, SMOTE, PCA</b>
   - [Credit Card Fraud Detection](https://github.com/joffincadn/Credit-card-fraud-detection) 
 
 <h2>🏆 Key Achievements</h2>
