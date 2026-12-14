@@ -11,7 +11,9 @@
 - <b>R, PCA, Robust PCA (RPCA), Regression Analysis, K-means Clustering</b>
   - [Robust PCA Analysis on Air Quality Index](https://github.com/joffincadn/RPCA-Analysis-Air-Quality-Index)
 - <b>Python, SQL, pandas, scikit-learn, Logistic Regression, SMOTE, PCA</b>
-  - [Credit Card Fraud Detection](https://github.com/joffincadn/Credit-card-fraud-detection) 
+  - [Credit Card Fraud Detection](https://github.com/joffincadn/Credit-card-fraud-detection)
+- <b>R, RStudio, Multiple Linear Regression, Regression Analysis, Statistical Modelling, Hypothesis Testing</b>
+  - [Predicting Car Resale Value Using Multiple Linear Regression](https://github.com/joffincadn/Predicting-Car-Resale-Value) 
 
 <h2>🏆 Key Achievements</h2>
 
