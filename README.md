@@ -8,8 +8,6 @@
 
 - <b>Python, PyTorch, U-Net, Autoencoder, RPCA</b>
   - [Brain MRI Restoration Using Deep Learning and Generative AI](https://github.com/joffincadn/BRAIN-MRI-RESTORATION-USING-CLASSICAL-AND-DEEP-LEARNING-APPROACHES)
-- <b>Python, pandas, Matplotlib, Seaborn, StatCan API</b>
-  - [Canada Labour Market Analysis](https://github.com/joffincadn/canada-labour-market-analysis)
 - <b>R, PCA, Robust PCA (RPCA), Regression Analysis, K-means Clustering</b>
   - [Robust PCA Analysis on Air Quality Index](https://github.com/joffincadn/RPCA-Analysis-Air-Quality-Index)
 
